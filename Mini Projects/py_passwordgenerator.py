@@ -90,5 +90,7 @@ def user_choice():
 
     elif choice=='5':
           mixed_characters()
+    else:
+        print('Invalid Choice')
           
 user_choice()
